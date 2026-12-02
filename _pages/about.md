@@ -27,7 +27,7 @@ latest_posts:
   .qz-media > .qz-soon {
     flex: 1 1 0;
     min-width: 0;
-    height: 220px;
+    height: 240px;
     object-fit: cover;
     border-radius: 6px;
     background: #fff;
@@ -35,6 +35,7 @@ latest_posts:
   }
   .qz-media > .qz-wide { flex: 2 1 0; }
   .qz-media > .qz-contain { object-fit: contain; }
+  .qz-media > .qz-photo-bg { background: #e6e0d6; }
   .qz-soon {
     display: flex;
     flex-direction: column;
@@ -104,7 +105,7 @@ Before Michigan, I studied mathematics and physics at NYU Tandon, where I worked
 <div class="qz-item">
   <div class="qz-media">
     <video src="{{ '/assets/video/mark_simple_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline></video>
-    <img src="{{ '/assets/img/projects/mark_simple_cad.jpg' | relative_url }}" alt="Mark Simple full CAD assembly" loading="lazy" data-zoomable>
+    <img class="qz-contain" src="{{ '/assets/img/projects/mark_simple_cad.jpg' | relative_url }}" alt="Mark Simple full CAD assembly" loading="lazy" data-zoomable>
   </div>
   <div class="qz-title"><a href="{{ '/projects/mark-simple/' | relative_url }}">Mark Simple: A Small Biped Robot</a></div>
   <p class="qz-desc">A personal biped robot project: full mechanical design in CAD and a learned walking policy tested in simulation.</p>
@@ -113,7 +114,7 @@ Before Michigan, I studied mathematics and physics at NYU Tandon, where I worked
 
 <div class="qz-item">
   <div class="qz-media">
-    <img src="{{ '/assets/img/projects/mark2_leg.jpg' | relative_url }}" alt="Mark 2 leg structure" loading="lazy" data-zoomable>
+    <img class="qz-contain qz-photo-bg" src="{{ '/assets/img/projects/mark2_leg.jpg' | relative_url }}" alt="Mark 2 leg structure" loading="lazy" data-zoomable>
     <div class="qz-soon"><strong>Full robot coming soon</strong>This project is updated as the build progresses.</div>
   </div>
   <div class="qz-title"><a href="{{ '/projects/mark-2/' | relative_url }}">Mark 2: Next-Generation Biped (In Progress)</a></div>
