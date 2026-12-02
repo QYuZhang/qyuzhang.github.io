@@ -4,7 +4,10 @@ title: About
 permalink: /
 subtitle: Mechanical Engineering student at the University of Michigan · <a href="https://sites.google.com/umich.edu/arcad-lab/">Agile Robot Control and Design (ARCaD) Lab</a>
 
-profile: false
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false # crops the image to make it circular
 
 selected_papers: false # publications are written out below so they can show multiple preview images
 social: true # includes social icons at the bottom of the page
