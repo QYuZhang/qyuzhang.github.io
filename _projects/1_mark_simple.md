@@ -11,7 +11,7 @@ Mark Simple is a personal biped robot project. I designed the full mechanical as
 
 <div class="row mt-3">
   <div class="col-sm-7 mt-3 mt-md-0">
-    {% include video.liquid path="assets/video/mark_simple_walk.mp4" class="img-fluid rounded z-depth-1" autoplay=true muted=true loop=true controls=true %}
+    {% include video.liquid path="assets/video/mark_simple_walk.mp4" class="img-fluid rounded z-depth-1" autoplay=false muted=false loop=true controls=true %}
   </div>
   <div class="col-sm-5 mt-3 mt-md-0">
     {% include figure.liquid loading="eager" path="assets/img/projects/mark_simple_cad.jpg" title="Mark Simple full assembly" class="img-fluid rounded z-depth-1" zoomable=true %}
