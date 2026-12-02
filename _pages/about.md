@@ -83,9 +83,9 @@ Before Michigan, I studied mathematics and physics at NYU Tandon, where I worked
 
 <div class="qz-item">
   <div class="qz-media">
-    <img src="https://zelinshen.github.io/assets/img/publication_preview/arcadian_robot.png" alt="Arcadian humanoid robot" loading="lazy" data-zoomable>
-    <img src="https://zelinshen.github.io/assets/img/publication_preview/arcadian_locomotion.gif" alt="Arcadian locomotion" loading="lazy">
-    <img src="https://zelinshen.github.io/assets/img/publication_preview/arcadian_box.gif" alt="Arcadian carrying a box" loading="lazy">
+    <img class="qz-contain" src="{{ '/assets/img/publication_preview/arcadian_robot.png' | relative_url }}" alt="Arcadian humanoid robot" loading="lazy" data-zoomable>
+    <img src="{{ '/assets/img/publication_preview/arcadian_locomotion.gif' | relative_url }}" alt="Arcadian locomotion" loading="lazy">
+    <img src="{{ '/assets/img/publication_preview/arcadian_box.gif' | relative_url }}" alt="Arcadian carrying a box" loading="lazy">
   </div>
   <div class="qz-title"><a href="https://arcadian-humanoid.github.io/">Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education</a></div>
   <p class="qz-authors">Zelin Shen, Gabriel Ramos Salinas, <strong><em>Qiyu Zhang</em></strong>, Yue Qin, Chen Qian, Yanran Ding</p>
