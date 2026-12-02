@@ -33,16 +33,45 @@
 @use "typograms";
 
 /* -----------------------------------------------------------------------------
- * Site color: University of Michigan blue (replaces al-folio's default purple)
- * Light mode uses Michigan Blue #00274C; dark mode uses a lighter blue so links
- * stay readable on the dark background.
+ * Site colors: University of Michigan blue + maize
+ * Light mode: Michigan Blue (#00274C) text links with a maize underline/highlight
+ *             (maize text on white is unreadable, so it is used as an accent).
+ * Dark mode:  Maize (#FFCB05) links, which read well on the dark background.
  * --------------------------------------------------------------------------- */
 :root {
   --global-theme-color: #00274c;
   --global-hover-color: #00274c;
+  --um-maize: #ffcb05;
+  --um-link-underline: #ffcb05;
+  --um-link-hover-bg: rgba(255, 203, 5, 0.35);
 }
 
 html[data-theme="dark"] {
-  --global-theme-color: #7fa9e0;
-  --global-hover-color: #7fa9e0;
+  --global-theme-color: #ffcb05;
+  --global-hover-color: #ffcb05;
+  --um-link-underline: transparent;
+  --um-link-hover-bg: transparent;
+}
+
+article p a,
+article li a,
+.news td a,
+.post-header .desc a {
+  text-decoration: underline;
+  text-decoration-color: var(--um-link-underline);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+article p a:hover,
+article li a:hover,
+.news td a:hover,
+.post-header .desc a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--um-link-underline);
+  background-color: var(--um-link-hover-bg);
+}
+
+.navbar .nav-item.active > .nav-link {
+  box-shadow: inset 0 -3px 0 var(--um-maize);
 }
