@@ -110,7 +110,7 @@ Before Michigan, I studied mathematics and physics at NYU Tandon, where I worked
   <div class="qz-media">
     <video src="{{ '/assets/video/mark_simple_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline></video>
     <img class="qz-contain" src="{{ '/assets/img/projects/mark_simple_cad.jpg' | relative_url }}" alt="Mark Simple full CAD assembly" loading="lazy" data-zoomable>
-    <video src="{{ '/assets/video/mark_simple_real_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_real_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline></video>
+    <video src="{{ '/assets/video/mark_simple_real_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_real_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline style="object-position: center 68%;"></video>
   </div>
   <div class="qz-title"><a href="{{ '/projects/mark-simple/' | relative_url }}">Mark Simple: A Small Biped Robot</a></div>
   <p class="qz-desc">A personal biped robot project: full mechanical design in CAD, a learned walking policy tested in simulation, and a physical prototype now walking on hardware.</p>
