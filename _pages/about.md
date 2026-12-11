@@ -108,6 +108,17 @@ Before Michigan, I studied mathematics and physics at NYU Tandon, where I worked
 
 <div class="qz-item">
   <div class="qz-media">
+    <img class="qz-contain" src="{{ '/assets/img/projects/arcadian_v2_leg_cad.jpg' | relative_url }}" alt="Arcadian V2 leg CAD" loading="lazy" data-zoomable>
+    <video src="{{ '/assets/video/arcadian_v2_swing_side.mp4' | relative_url }}" poster="{{ '/assets/img/projects/arcadian_v2_swing_side_poster.jpg' | relative_url }}" autoplay muted loop playsinline></video>
+    <video src="{{ '/assets/video/arcadian_v2_ankle_rom.mp4' | relative_url }}" poster="{{ '/assets/img/projects/arcadian_v2_ankle_rom_poster.jpg' | relative_url }}" autoplay muted loop playsinline style="object-position: center 65%;"></video>
+  </div>
+  <div class="qz-title"><a href="{{ '/projects/arcadian-v2/' | relative_url }}">Arcadian V2: Humanoid Leg &amp; Parallel Ankle (ARCaD Lab)</a></div>
+  <p class="qz-desc">Leg and 2-DOF parallel ankle design for Arcadian V2, the next version of our open-source adult-size humanoid. Two shank motors drive ankle pitch and roll through rod-end links; first hardware tests shown.</p>
+  <div class="qz-links"><a href="{{ '/projects/arcadian-v2/' | relative_url }}">Project Page</a></div>
+</div>
+
+<div class="qz-item">
+  <div class="qz-media">
     <video src="{{ '/assets/video/mark_simple_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline></video>
     <img class="qz-contain" src="{{ '/assets/img/projects/mark_simple_cad.jpg' | relative_url }}" alt="Mark Simple full CAD assembly" loading="lazy" data-zoomable>
     <video src="{{ '/assets/video/mark_simple_real_walk.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mark_simple_real_walk_poster.jpg' | relative_url }}" autoplay muted loop playsinline style="object-position: center 68%;"></video>
